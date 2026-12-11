@@ -10,4 +10,4 @@ One entry each time you use an AI tool (including Claude Code) for this project.
 | Dec 10 | Claude Code | Re-run exp1 and exp2, move them into folders, and draft the READMEs from my logs | Its re-run matched my logs (0/100, 100/100, 100/100; all rushes 100/100) | Kept the folders and the README wording |
 
 ## One thing the AI got wrong (or that I confirmed it got right)
-What it said, how I tested it, what was true: (fill in if you use AI)
+Nothing it told me turned out wrong, because I had it show me its sources so I could check them myself. One I confirmed it got right: Rust's `u32` can't hold a negative number, but it doesn't make the count safe. I checked the Rust Book's data types chapter (https://doc.rust-lang.org/book/ch03-02-data-types.html). A debug build panics on overflow, and a `--release` build wraps around, so 1 − 2 becomes 4,294,967,295. The safe fix is `checked_sub`.
