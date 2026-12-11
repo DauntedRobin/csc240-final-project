@@ -1,14 +1,3 @@
 # Requirements coverage
 
-List every client need and rule from my scenario, and which experiment tests it.
-Every row needs at least one experiment. Plan at least two experiments.
-
-| Requirement (client need or rule) | Experiment | Test case(s) |
-|---|---|---|
-| TODO |  |  |
-
-## Experiments
-| # | Question it answers | Folder |
-|---|---|---|
-| 1 | TODO | experiments/ |
-| 2 | TODO | experiments/ |
+My coverage check (every client need and rule, and which experiment tests it) is in both Activity Logs in `activity-logs/`. Each experiment's README in `experiments/` lists the requirements it covers.

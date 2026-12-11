@@ -1,8 +1,3 @@
 # Decisions
 
-Record decisions someone might ask "why?" about (scope, language choice, what to test). Skip small ones.
-
-## TODO: first decision
-- **Decision:**
-- **Why:**
-- **Other options I considered:**
+My main decisions are explained in `proposal.md` and my presentation deck (`Ticket Sales Under Load Why Python.pptx`): choosing Python (slide 4) and combining simulating and timing the rush into one experiment (slide 6).
