@@ -26,7 +26,8 @@ Takes under a minute. It also writes `rush3_outcomes.txt` here: every request's 
 | Timing | all three rushes | under a second per rush; Rush 2 fastest | average: Rush 1 97.4 ms, Rush 2 10.4 ms, Rush 3 100.2 ms | ✅ |
 
 Times from the Dec 8 log (fastest / average / slowest ms): Rush 1 61.8 / 97.4 / 174.4; Rush 2 7.4 / 10.4 / 13.3; Rush 3 61.9 / 100.2 / 203.5.
-Re-run on Dec 10: all three rushes 100/100 again; averages 100.0, 4.4 and 106.8 ms; Rush 2 had 96 different winner groups. Times and winners change every run.
+My slides and proposal use my later run on Dec 10: all three rushes 100/100. Times (fastest / average / slowest ms): Rush 1 29.9 / 91.1 / 165.0; Rush 2 2.7 / 3.6 / 6.7; Rush 3 32.3 / 105.5 / 306.5. Rush 3 confirmed 34 to 50. Winner groups: 100, 92 and 100.
+A re-run by Claude on Dec 10: all three rushes 100/100 again; averages 100.0, 4.4 and 106.8 ms; Rush 2 had 96 different winner groups. Times and winners change every run.
 
 ## Unresolved errors and what remains untested
 - No errors or crashes; no run failed a check.

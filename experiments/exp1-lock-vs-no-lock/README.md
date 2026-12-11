@@ -33,7 +33,8 @@ Part B: capacity 100, 1,000 requests of 1 seat, 100 runs per version.
 | No lock, no gap | 1,000 threads × 100 runs | Still oversells sometimes, just less | 100/100 runs correct, the bug never showed up | ❌ |
 | Lock, 1 ms payment gap | 1,000 threads × 100 runs | Exactly 100 / 900 / 0 every run | 100/100 runs correct | ✅ |
 
-Re-run on Dec 10 gave the same pattern: 0/100, 100/100, 100/100 (no-lock-gap range 113 to 465 confirmed). Exact numbers change from run to run.
+The table above is from my Dec 8 run (Activity Log 1). My slides and proposal use my later run on Dec 10, with the same pattern: no lock with the 1 ms gap was 0/100 correct, 112 to 467 confirmed, worst run −367 remaining; no lock, no gap 100/100; lock 100/100.
+A re-run by Claude on Dec 10 also gave the same pattern: 0/100, 100/100, 100/100 (no-lock-gap range 113 to 465 confirmed). Exact numbers change from run to run.
 
 ## Unresolved errors and what remains untested
 - No errors or crashes. The no-lock version gives wrong counts with no warning.
